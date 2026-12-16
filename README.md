@@ -33,9 +33,10 @@ The execution mode comes from the `NODE_ENV` environment variable (set with `cro
 
 ## Operating system of the executable
 
-- The executable delivered with this project was built on **Linux x64** (`Galactic Starship Emporium-1.0.0.AppImage`).
-- `npm run dist` on **macOS** produces a `.dmg` and a `.zip`, on **Windows** an NSIS installer
-  (targets are configured in the `build` block of `package.json`). electron-builder always packages for the OS it runs on.
+- The executable delivered with this project was built on **macOS (Apple Silicon, arm64)**: `Galactic Starship Emporium-1.0.0-arm64.dmg`.
+- Download: https://github.com/yterlow/galactic-starship-emporium/releases/tag/v1.0.0
+- The app is not code-signed: on first launch use right-click → Open.
+- `npm run dist` on **Windows** produces an NSIS installer and on **Linux** an AppImage (targets are configured in the `build` block of `package.json`).
 
 ## Native system features
 
